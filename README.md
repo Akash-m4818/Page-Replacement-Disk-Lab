@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Page & Disk Lab
 **Interactive Page Replacement and Disk Scheduling Simulator**
 
@@ -68,3 +69,7 @@ SCAN direction: `Right`
 
 ## Scope and limitations
 This is an educational simulation, not a real operating-system memory manager or disk driver. The SCAN implementation travels to the selected disk boundary before reversing. Head movement is measured in cylinder-distance units and is not a full real-world disk latency model.
+=======
+# Page-Replacement-Disk-Lab
+Interactive Page Replacement and Disk Scheduling Simulator
+>>>>>>> ffcdf78d1faf4df3d892f19b53e4418f7fdd3939
